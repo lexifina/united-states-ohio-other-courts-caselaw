@@ -1,6 +1,6 @@
 # US case law: The trial and other courts of Ohio
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the trial and other courts of Ohio, United States, which global-law reads at `united-states/ohio-other-courts/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the trial and other courts of Ohio, United States, which global-law reads at `united-states/ohio/other-courts/caselaw/`.
 
 Every published opinion of the trial and other courts of Ohio in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 20,681 decisions from 1816-03-01 to the end of the source (Ohio C.C. (N.S.), Ohio C.C. Dec., Ohio N.P. (n.s.), Ohio Cir. Dec., Ohio C.C., Ohio Law Abs., Ohio Misc. 2d, Ohio N.P., Ohio Misc., Cin. Sup. Ct. Rep., Disney (Ohio), Ohio L.R. and 9 more).
